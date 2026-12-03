@@ -1,4 +1,4 @@
-import UserMenu from "./UserMenu";
+import UserMenu from "../components/UserMenu";
 
 function MyPage() {
   const userName = localStorage.getItem('userName')

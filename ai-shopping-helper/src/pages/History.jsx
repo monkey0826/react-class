@@ -1,5 +1,5 @@
 import { useState } from "react";
-import UserMenu from "./UserMenu";
+import UserMenu from "../components/UserMenu";
 
 function History() {
     const [history,setHistory] = 
